@@ -22,7 +22,7 @@ function EarnWidgetContent() {
 
   // Basic widget configuration
   const widgetConfig: WidgetStyleConfig = {
-    theme: "light",
+    theme: "dark",
     showNavigation: true,
     padding: "default",
     rounding: "lg",
